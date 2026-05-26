@@ -1,0 +1,6 @@
+{
+  "Name": "Department_ProcessName",
+  "ProjectType": "Process",
+  "Description": "RE Framework Template for Dev ",
+  "MainFile": "Main.xaml"
+}
